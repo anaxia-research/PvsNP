@@ -47,3 +47,13 @@ Every line must list only propext, Classical.choice, Quot.sound (or no axioms). 
 #print axioms PvsNP.tree_cube_const
 #print axioms PvsNP.tree_fanin_ratio
 #print axioms PvsNP.tree_weight_bits
+#print axioms PvsNP.nw_eq
+#print axioms PvsNP.two_mul_le_two_pow
+#print axioms PvsNP.nw_le_four_pow
+#print axioms PvsNP.tag_test_one
+#print axioms PvsNP.tag_injective_iff_bijective
+#print axioms PvsNP.tag_test_two_address
+#print axioms PvsNP.selector_sum
+#print axioms PvsNP.tag_test_two
+#print axioms PvsNP.gadget_le
+#print axioms PvsNP.gates_of_volume
