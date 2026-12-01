@@ -2,8 +2,9 @@
 
 **Deep Bhattacharjee**
 
-Checks for the second paper of the series. It cites the first paper,
-[doi:10.20944/preprints202611.0576.v2](https://doi.org/10.20944/preprints202611.0576.v2).
+Checks for Section 12 (integer networks and unambiguous circuits) of the paper
+*Superlinear Circuit Lower Bounds for Element Distinctness* (Preprints 202611.0576),
+in [`../papers/`](../papers).
 
 | Proved | Open |
 | :--- | :--- |

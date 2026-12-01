@@ -1,5 +1,5 @@
 # Shared helpers for the checks of the finite statements of
-# "Superlinear Wire Lower Bounds for Gates of Fan-In N^(1-delta)".
+# "Superlinear Circuit Lower Bounds for Element Distinctness".
 # Standard library only; all arithmetic is exact (Int, Int128, BigInt, Rational{BigInt}).
 if !isdefined(Main, :PVSNP_COMMON)
 const PVSNP_COMMON = true

@@ -1,22 +1,15 @@
 cff-version: 1.2.0
-message: "If you use this archive, please cite it as below."
-title: "Superlinear Wire Lower Bounds for Gates of Fan-In N^(1-delta)"
+message: "If you use this software, please cite the paper below."
+title: "Superlinear Circuit Lower Bounds for Element Distinctness"
 authors:
   - family-names: Bhattacharjee
     given-names: Deep
     orcid: "https://orcid.org/0000-0003-0466-750X"
     affiliation: "Formerly, Electro-Gravitational Space Propulsion Laboratory (EGSPL), Bhubaneswar, Odisha 751030, India"
 license: MIT
-version: 2.0.0
-doi: 10.5281/zenodo.24163297
-identifiers:
-  - type: doi
-    value: 10.5281/zenodo.23934034
-    description: Concept DOI of all versions
-date-released: 2026-11-12
-repository-code: "https://github.com/creelie/pvsnp"
+repository-code: "https://github.com/anaxia-research/PvsNP"
 keywords:
-  - P versus NP
   - circuit lower bounds
+  - element distinctness
   - tensor networks
-  - threshold circuits
+  - wire complexity

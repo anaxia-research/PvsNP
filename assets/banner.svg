@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Superlinear Wire Lower Bounds for Gates of Fan-In N^(1-delta)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Superlinear Circuit Lower Bounds for Element Distinctness">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1026"/><stop offset="0.55" stop-color="#1b1147"/><stop offset="1" stop-color="#04263a"/></linearGradient>
 <linearGradient id="tt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"><animate attributeName="stop-color" values="#22d3ee;#f472b6;#f59e0b;#22d3ee" dur="9s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#a78bfa"><animate attributeName="stop-color" values="#a78bfa;#34d399;#22d3ee;#a78bfa" dur="9s" repeatCount="indefinite"/></stop></linearGradient>
@@ -157,9 +157,9 @@ text{font-family:Georgia,'Times New Roman',serif}
 <rect class="g" x="248" y="79" width="14" height="14" rx="3" fill="#0b1026" stroke="#34d399" stroke-width="2" style="animation-delay:2.09s"/>
 <rect class="g" x="391" y="79" width="14" height="14" rx="3" fill="#0b1026" stroke="#7c5cff" stroke-width="2" style="animation-delay:1.03s"/>
 <rect class="g" x="248" y="33" width="14" height="14" rx="3" fill="#0b1026" stroke="#34d399" stroke-width="2" style="animation-delay:1.52s"/>
-<text x="520" y="98" font-size="40" fill="url(#tt)" font-weight="bold">Superlinear Wire Lower Bounds</text>
-<text x="520" y="146" font-size="34" fill="url(#tt)">for Gates of Fan-In N<tspan baseline-shift="super" font-size="22">1−δ</tspan></text>
-<text x="520" y="196" font-size="20" fill="#cbd5e1">a language in E<tspan baseline-shift="super" font-size="14">NP</tspan> needs more than c(δ) N √log N wires</text>
-<text x="520" y="226" font-size="20" fill="#cbd5e1">tensor-network counting in time 2<tspan baseline-shift="super" font-size="14">O(s/√log s)</tspan></text>
+<text x="520" y="98" font-size="40" fill="url(#tt)" font-weight="bold">Superlinear Circuit Lower Bounds</text>
+<text x="520" y="146" font-size="34" fill="url(#tt)">for Element Distinctness</text>
+<text x="520" y="196" font-size="20" fill="#cbd5e1">a function in P that needs Ω(N (log N)<tspan baseline-shift="super" font-size="14">σ</tspan>) gates of fan-in two</text>
+<text x="520" y="226" font-size="20" fill="#cbd5e1">E<tspan baseline-shift="super" font-size="14">NP</tspan>: c(δ) N (log N)<tspan baseline-shift="super" font-size="14">1/2</tspan> wires · S<tspan baseline-shift="sub" font-size="14">2</tspan>E: optimal wire bound</text>
 <text x="520" y="266" font-size="17" fill="#94a3b8">Deep Bhattacharjee · Lean 4 · Julia · P versus NP remains open</text>
 </svg>

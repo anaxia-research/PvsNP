@@ -4,3 +4,4 @@ import PvsNP.GT
 import PvsNP.Valuation
 import PvsNP.Transfer
 import PvsNP.Constants
+import PvsNP.Distinctness
