@@ -57,3 +57,45 @@ proof uses:
   small tensors, but it is not solved here.
 - Even with explicit gadget constants, sigma would be extremely small: B contains b_rec = b_g^t,
   and the reset parameter D = 8^(2700^t) feeds the lane and result parameters that also enter B.
+
+## Second attempt, 2 December 2026 (evening)
+
+The question was whether either non-effective step can be replaced by an
+explicit argument.
+
+1. **The six-site gap (`six_gap`).** For a spectral point `f`, the numbers
+   `d(a, b) = log2 f(wire a b 2)` form a pseudometric. `six_gap` shows that the
+   two demand lengths `d(A, B) + d(C, D)` cannot equal four times the largest of
+   the eight supply lengths. The proof uses one property beyond the triangle
+   inequality: Busemann convexity for points at the same fraction of two
+   geodesic segments (`Spectral/Transport.lean`, `busemann`, `unique_midpoint`).
+   That property is essential. The shortest-path metric of the supply graph
+   itself has `d(A, B) = d(C, D) = 2` with every supply edge of length 1, so
+   pseudometrics alone give ratio exactly 4 and no gap.
+
+   An explicit gap `d(A, B) + d(C, D) <= 4 - delta` (supply edges normalised to
+   at most 1) needs Busemann convexity for points that are only approximately on
+   a geodesic. The halving argument in `busemann` uses exact fractions, and no
+   such approximate version is stated. We expect a quantitative version along
+   the same lines, but it is not written.
+
+2. **The Positivstellensatz (`strictComparison`).** Even with an explicit
+   spectral gap, the passage from "strict inequality at every spectral point" to
+   a comparison `sixDemand^(b z) <= C * sum ...` with explicit `b` and `C`
+   rests on the duality theory of the asymptotic spectrum (compactness and a
+   Positivstellensatz). No effective version of that duality is known for this
+   semiring. Bypassing it would require an explicit restriction: a network-coding
+   scheme that delivers the two demand pairs with fewer than four supply wires
+   per block. We found none, and none appears in the literature we checked.
+
+3. **The route of the paper (Theorem 14.10).** There every `sigma < 1/2` is
+   admissible if characteristic two has no ports. The randomized weak exponential
+   time hypothesis implies that no characteristic has ports
+   (OpenAI, Theorem 13.1 of the batch paper). So under that hypothesis every
+   `sigma < 1/2` is admissible, as the paper states. Proving the absence of ports
+   without a hypothesis is an open question about bounded-degree graphs and
+   Poincare inequalities in Hadamard spaces.
+
+**Conclusion.** No unconditional explicit value of sigma is obtained. The
+explicit statement available is the conditional one already in the paper: under
+the randomized weak exponential time hypothesis, every `sigma < 1/2` works.
