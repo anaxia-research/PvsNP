@@ -53,3 +53,10 @@ lake env lean Axioms.lean
 ```
 
 The expected output lists only `propext`, `Classical.choice` and `Quot.sound`.
+
+## Explicit sigma
+
+`explicit_sigma.md` traces the exponent through the formal proof. The exponent is explicit as
+a function of one fixed six-site tensor comparison. The constants of that comparison come from
+compactness of the asymptotic spectrum of tensors and a Positivstellensatz-type comparison, so
+the proof gives no numerical value of sigma.
