@@ -1,0 +1,1 @@
+The files Network.lean, ListBounds.lean, Hard.lean, lean-toolchain and lake-manifest.json in this folder are copied unchanged from https://github.com/openai/math (folder lean/, revision 3344da59991ed94f9ba711217b29c1d760badfa6) and are distributed under the Apache License 2.0 in LICENSE.
